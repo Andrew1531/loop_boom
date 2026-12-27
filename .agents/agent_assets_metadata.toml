@@ -1,0 +1,16 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "I8p48cQMh6D4MFONk5XrM"
+uri = "file://artifacts/crochet-shop/public/images/craft-corner.jpg"
+type = "image"
+title = "Craft corner artwork (preview)"
+description = "Pastel illustration made for the shop's storefront. It is decoration, not an item for sale."
+logical_id = "58867510-2f16-4205-85a6-044144a2bff5"
+content_hash = "sha256:ac90dd93621b0786dd2e00300793bb61fe5e4c6c5b9e8a99f45319f0cee0c91a"
+size = 746338
+mtime_ms = 1798393783949
+storage_uri = "gcs://replit-rams-assets-picard/rams/assets/repl:56ac485a-89bf-4820-9c6a-a87efaf38d18/58867510-2f16-4205-85a6-044144a2bff5/be43cfc2-37f4-4a8d-8cdc-21421b38ecca"
+storage_version_token = "1798394102024942"
+content_type = "image/jpeg"

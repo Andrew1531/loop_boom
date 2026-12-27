@@ -1,0 +1,28 @@
+kind = "web"
+previewPath = "/"
+title = "Crochet Shop"
+description = "A pastel online shop for handmade crocheted plush dolls and figures, plus other handmade crafts, with a private owner studio for adding products and reading order requests."
+version = "1.0.0"
+id = "artifacts/crochet-shop"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 18761
+
+[services.development]
+run = "pnpm --filter @workspace/crochet-shop run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/crochet-shop", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/crochet-shop/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "18761"
+BASE_PATH = "/"
